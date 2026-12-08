@@ -1,0 +1,15 @@
+{
+  "name": "askyourai-core",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Dependency-free buyer-owned decision widget",
+  "main": "widget.js",
+  "scripts": {
+    "test": "node test.cjs",
+    "demo": "python3 -m http.server 8769 --bind 127.0.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
