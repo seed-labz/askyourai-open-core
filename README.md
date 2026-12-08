@@ -31,6 +31,6 @@ An optional ordinary link to the hosted beta is included in the demo. Remove tha
 
 ## Version and scope
 
-0.1.1 — one-click public prompt handoff plus clipboard fallback, deep-frozen provider definitions and external stylesheet. The hosted ActWithYourAI implementation and private deployment infrastructure are not included. MIT license applies to the files in this repository. No dependencies are installed by the core.
+0.1.2 — synchronous copy before provider navigation with async and visible fallback; 0.1.1 — one-click public prompt handoff plus clipboard fallback, deep-frozen provider definitions and external stylesheet. The hosted ActWithYourAI implementation and private deployment infrastructure are not included. MIT license applies to the files in this repository. No dependencies are installed by the core.
 
 For bug reports, share a minimal fictional fixture, browser version and reproducible steps, never private prompts.
